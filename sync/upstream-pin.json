@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "task": "PR-101",
+  "status": "PINNED_API_METADATA_ONLY",
+  "product": {
+    "repository": "choko510/Serein",
+    "repo_id": "1476553643",
+    "approved_initial_main": "6d1fa13f776545492a0250ca3973c54890d8a286"
+  },
+  "upstream": {
+    "repository": "ViceVerse-cz/Serein",
+    "repo_id": "1363199101",
+    "read_only": true,
+    "source_ref": "refs/heads/main",
+    "commit": "6d1fa13f776545492a0250ca3973c54890d8a286",
+    "tree": "3f7b8cde8c3ad1b07652fa1f9780dee9eff2d300",
+    "object_format": "sha1"
+  },
+  "design": {
+    "repository": "choko510/Serein-docs",
+    "commit": "290fd5568011a974b43a872819511e4ac6c2631d",
+    "authorization": "P1-WORK-2026-11-29",
+    "policy": "R11-D/1",
+    "canonical_plan_blob": "261ef077f6f8031c9789ef62f50832d1ffc573d8",
+    "hosting_amendment": "ADR-002-H",
+    "hosting_amendment_blob": "be32c4c3f91285ee91c7bed089489a51efea2db4",
+    "authorization_blob": "19a7b6fa26e2975eae50f1cad817b2d048f06af0",
+    "receipt_contract_blob": "86ee5f02d84193a16de3d3acf8c5fe6c21c39d24",
+    "bootstrap_state_machine_blob": "d895839e5e378fee0bf82cf1a0b5028554a1ef99"
+  },
+  "files": [
+    {
+      "path": "Cargo.lock",
+      "git_blob": "4806023f33a6beeec0e9b7ef2992aad8de6d584a",
+      "bytes": 230684,
+      "sha256": "9163536991d2b72d726599e67c8dda204c8b0fa19b9fbf58f9f2c7003c3ce127"
+    },
+    {
+      "path": "Cargo.toml",
+      "git_blob": "3ae08b2ecbd54536ecaa6b5f5a2c04e9951e9411",
+      "bytes": 8883,
+      "sha256": "788633e5ca0b438336aa810eb8750bd8a50a0104819958df2e10d2edab732119"
+    },
+    {
+      "path": "rust-toolchain.toml",
+      "git_blob": "58eef2ccd48f957feeada49b17ad1e3fd667bf8c",
+      "bytes": 86,
+      "sha256": "d13306be0ecda81ce779baa290ffb417380d525928477f16200884b5169cca33"
+    },
+    {
+      "path": "extensions/Cargo.lock",
+      "git_blob": "67be3974ebb485337a8855579a77282e6baee2f1",
+      "bytes": 10364,
+      "sha256": "07be1d1f9570693a2b0be09503307aa70c99be52e332f7216bc6d8e717686faf"
+    },
+    {
+      "path": "extensions/Cargo.toml",
+      "git_blob": "10747141f2b1aea1b432e5dd593a2da2dafe3c34",
+      "bytes": 651,
+      "sha256": "20685a1ecb75ff0f95462d985f870bcf3c6f28beb2e162c6bb1d8ad837c16b42"
+    },
+    {
+      "path": "examples/extensions/Cargo.lock",
+      "git_blob": "7ff4bf4d79836734fd71b39821da75304747ce00",
+      "bytes": 10191,
+      "sha256": "e731a53499b127a2a85644ab35c596987aa96a13842e065a27ca77b92e02782e"
+    },
+    {
+      "path": "examples/extensions/Cargo.toml",
+      "git_blob": "e191c43a477de422e215b958cb4269a600518178",
+      "bytes": 397,
+      "sha256": "614e91f64d0503efa737efeb6f8b334e7ec0cf24b3fca51e89d6cd689ae13b60"
+    },
+    {
+      "path": "fuzz/Cargo.lock",
+      "git_blob": "fdafcc133312aaed7021e5ca153c40a8c75f623f",
+      "bytes": 20718,
+      "sha256": "d1d5d1f8e6d5d6da6be30d328c1699c390a3b998be6728edfe614a93d65517c5"
+    },
+    {
+      "path": "fuzz/Cargo.toml",
+      "git_blob": "3a45c070cc56ab93f06afc65b0d43a37e146d2ee",
+      "bytes": 786,
+      "sha256": "40e5830816f0ddc73424519d3b94170acfd0f99ccb7dc51fa07c357e11ebb769"
+    }
+  ],
+  "toolchain": {
+    "rust": "1.99.1",
+    "msrv": "1.99",
+    "profile": "minimal",
+    "components": [
+      "rustfmt",
+      "clippy"
+    ],
+    "observed_runtime": null
+  },
+  "execution": {
+    "profile": "U",
+    "cargo_profile": "dev",
+    "feature_sets": [
+      {
+        "id": "desktop-default",
+        "package": "serein",
+        "args": []
+      },
+      {
+        "id": "desktop-no-defaults",
+        "package": "serein",
+        "args": [
+          "--no-default-features"
+        ]
+      },
+      {
+        "id": "synthetic-demo",
+        "package": "serein",
+        "args": [
+          "--features",
+          "serein/demo"
+        ]
+      }
+    ],
+    "network": "deny-external",
+    "promotion_allowed": false,
+    "publication_allowed": false,
+    "targets": [
+      {
+        "os": "linux",
+        "arch": "x64",
+        "runner": "ubuntu-24.04",
+        "rust_target": "x86_64-unknown-linux-gnu",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      },
+      {
+        "os": "linux",
+        "arch": "arm64",
+        "runner": "ubuntu-24.04-arm",
+        "rust_target": "aarch64-unknown-linux-gnu",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      },
+      {
+        "os": "windows",
+        "arch": "x64",
+        "runner": "windows-2025",
+        "rust_target": "x86_64-pc-windows-msvc",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      },
+      {
+        "os": "windows",
+        "arch": "arm64",
+        "runner": "windows-11-arm",
+        "rust_target": "aarch64-pc-windows-msvc",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      },
+      {
+        "os": "macos",
+        "arch": "x64",
+        "runner": "macos-15-intel",
+        "rust_target": "x86_64-apple-darwin",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      },
+      {
+        "os": "macos",
+        "arch": "arm64",
+        "runner": "macos-15",
+        "rust_target": "aarch64-apple-darwin",
+        "canary": "NOT_RUN",
+        "baseline": "NOT_RUN"
+      }
+    ],
+    "machine_work_receipt": "NOT_ISSUED_OR_CONSUMED",
+    "ev_isolation": "BLOCKED"
+  }
+}
