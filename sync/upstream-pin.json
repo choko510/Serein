@@ -119,7 +119,7 @@
         ]
       }
     ],
-    "network": "deny-external",
+    "network": "normal-development; offline/demo for app smoke checks",
     "promotion_allowed": false,
     "publication_allowed": false,
     "targets": [
@@ -128,7 +128,6 @@
         "arch": "x64",
         "runner": "ubuntu-24.04",
         "rust_target": "x86_64-unknown-linux-gnu",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       },
       {
@@ -136,7 +135,6 @@
         "arch": "arm64",
         "runner": "ubuntu-24.04-arm",
         "rust_target": "aarch64-unknown-linux-gnu",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       },
       {
@@ -144,7 +142,6 @@
         "arch": "x64",
         "runner": "windows-2025",
         "rust_target": "x86_64-pc-windows-msvc",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       },
       {
@@ -152,7 +149,6 @@
         "arch": "arm64",
         "runner": "windows-11-arm",
         "rust_target": "aarch64-pc-windows-msvc",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       },
       {
@@ -160,7 +156,6 @@
         "arch": "x64",
         "runner": "macos-15-intel",
         "rust_target": "x86_64-apple-darwin",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       },
       {
@@ -168,11 +163,17 @@
         "arch": "arm64",
         "runner": "macos-15",
         "rust_target": "aarch64-apple-darwin",
-        "canary": "NOT_RUN",
         "baseline": "NOT_RUN"
       }
     ],
-    "machine_work_receipt": "NOT_ISSUED_OR_CONSUMED",
-    "ev_isolation": "BLOCKED"
+    "primary_target": "x86_64-pc-windows-msvc",
+    "all_target_validation_required": false,
+    "note": "U identifies the pinned upstream, not a development gate. Other targets are reference only; no native run is claimed. Product main promotion and public distribution require separate approval."
+  },
+  "development_policy": {
+    "adr": "ADR-DEV-001",
+    "docs_commit": "dec7fd937d0ca01c84bb906f16ee219834d5e585",
+    "adr_blob": "053bae5aba15d1471ab3a81c47133422bc4a6365",
+    "prompt_blob": "3f3a675cb2d66339cb3cfbd57b678b539b7e8757"
   }
 }
